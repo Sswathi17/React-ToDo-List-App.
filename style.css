@@ -1,0 +1,85 @@
+body {
+  background: #f3f4f6;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.todo-container {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 25px;
+  min-height: 100vh;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.title-icon {
+  width: 30px;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+.input-box {
+  display: flex;
+  margin: 25px 0;
+  background: #e5e7eb;
+  border-radius: 30px;
+  padding: 5px;
+}
+
+.input-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 12px 15px;
+  outline: none;
+}
+
+.input-box button {
+  background: #ea580c;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  gap: 10px;
+}
+
+.todo-text {
+  flex: 1;
+  color: #374151;
+  font-size: 16px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.icon {
+  cursor: pointer;
+}
+
+.tick-icon {
+  width: 25px;
+}
+
+.delete-icon {
+  width: 15px;
+}
